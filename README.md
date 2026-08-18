@@ -3,7 +3,7 @@ Organizador de Arquivos por Ano
 
 Projeto de estudo da biblioteca os do Python. O script organiza arquivos .txt em subpastas de acordo com o ano indicado no nome do arquivo.
 
-Como funciona
+Como funciona:
 
 Os arquivos seguem o padrão mês + ano (ex: jan22.txt, fev23.txt). O script:
 
@@ -14,8 +14,13 @@ Estrutura do projeto
 Automação
 
 Python/
+
 ├── arquivos/
+
 │   ├── 22/
+
 │   ├── 23/
+
 │   └── (arquivos .txt soltos)
+
 └── main.py
