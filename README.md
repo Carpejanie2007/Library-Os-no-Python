@@ -11,7 +11,9 @@ Lista os arquivos da pasta de origem com os.listdir().
 Verifica os dois últimos caracteres do nome de cada arquivo para identificar o ano.
 Move o arquivo para a subpasta correspondente (22 ou 23) com os.rename().
 Estrutura do projeto
-AutomaçãoPython/
+Automação
+
+Python/
 ├── arquivos/
 │   ├── 22/
 │   ├── 23/
